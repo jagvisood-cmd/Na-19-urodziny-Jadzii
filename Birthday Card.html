@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Wszystkiego Najlepszego 🎉!!!</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="overlay" id="welcomeOverlay">
+            <div class="sticker-window">
+                <img src="https://media.tenor.com/nMi95UhfCmkAAAAM/sad-sorry.gif" alt="Sorry image">
+            </div>
+            <div class="overlay-content">
+                <h2>Przyproszenie 🥺</h2>
+                <p>💖 Przepraszam, że nie mogłam być na Twoich urodzinach. Naprawdę bardzo mi przykro. 🥺<br><br>
+                Obiecuję, że już niedługo Ci to wynagrodzę i wspólnie to nadrobimy! ❤️<br><br>
+                A na razie proszę, przyjmij ten mały prezent ode mnie. 🎁✨</p>
+                <button class="overlay-btn" onclick="closeOverlay()">Odbierz prezent 🎁</button>
+            </div>
+            <div class="sticker-window">
+                <img src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyM3RmamJsdTBuYmhna3VmcjJ0Z3BhMWpoeWRqOWhydGVrcWN4a3R1YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fV8iuSEwLQ6005diSh/giphy.gif" alt="Right Sticker Graphic">
+            </div>
+        </div>
+        <div class="container">
+            <h1>✨ Sto Lat Jagódka! ✨</h1>
+            <p class="subtitle">Kliknij na prezenty poniżej, aby odkryć niespodzianki!💖</p>
+            <div class="gif-container">
+                <img src="https://birthdaycake24.com/uploads/worigin/2019/06/18/bd-gif5d0840a2bdea0_503e82571271c49db4e4f645e4cacdae.gif"alt="Cute birthday cake" style="height: 200px; width: 200px; margin-left: 450px; margin-bottom: 20px;">
+                <img src="https://online.hitpaw.com/images/topics/video-generator/orange-kitten-with-birthday-sparklers.gif" alt="Cute party capybara" style="height: 200px; width: 200px; align-content: center; margin-left: 20px;">
+            </div>
+            <hr style="border: 0; height: 1px; background: #eee; margin: 40px 0;">
+            <div class="message-section">
+                <div class="grid">
+                    <!-- Box 1 -->
+                    <div class="card" onclick="revealMessage(this)">
+                        <div class="icon">✉️</div>
+                        <div class="box-label">Życzenie dla Ciebie</div>
+                        <p class="hidden-message">Życzę Ci mnóstwa szczęścia, zdrowia i pomyślności. ❤️ Niech na Twojej twarzy zawsze gości uśmiech, a każdy dzień przynosi Ci powody do radości. Trzymam za Ciebie mocno kciuki, żebyś świetnie zdała maturę i dostała się tam, gdzie najbardziej tego pragniesz. Niech spełniają się wszystkie Twoje marzenia – zarówno te małe, jak i te największe.🎉🌟</p>
+                    </div>
+
+                <!-- Box 2 -->
+                    <div class="card" onclick="revealMessage(this)">
+                        <div class="icon">🍕</div>
+                        <div class="box-label">Plan na ten tydzień</div>
+                        <p class="hidden-message">Mam nadzieję, że uda nam się spotkać jeszcze w tym tygodniu, żebym mogła Ci wynagrodzić to, że nie mogłam być na Twoich urodzinach. Bardzo mi na tym zależy i chciałabym spędzić z Tobą trochę czasu oraz osobiście złożyć Ci życzenia.❤️🥳🍕</p>
+                    </div>
+
+                <!-- Box 3 -->
+                    <div class="card" onclick="revealMessage(this)">
+                        <div class="icon">🔮</div>
+                        <div class="box-label">Na przyszłość</div>
+                        <p class="hidden-message">Mam nadzieję, że ten rok będzie dla Ciebie jeszcze lepszy niż wszystkie poprzednie. Niech przyniesie Ci mnóstwo szczęścia, pięknych wspomnień, świetnej zabawy, sukcesów i odrobiny szczęścia każdego dnia. Życzę Ci, żeby wszystko układało się dokładnie tak, jak sobie wymarzysz.✨🍀🚀</p>
+                    </div>
+
+                <!-- Box 4 -->
+                    <div class="card" onclick="revealMessage(this)">
+                        <div class="icon">🎂</div>
+                        <div class="box-label">Ważne przypomnienie</div>
+                        <p class="hidden-message">A teraz przede wszystkim... baw się dziś najlepiej, jak tylko potrafisz! 🥳 Mam nadzieję, że spędzisz wspaniałe urodziny, będziesz się dużo śmiać, zjesz pyszny tort, dostaniesz mnóstwo prezentów i stworzysz piękne wspomnienia z bliskimi. Ciesz się tym dniem w pełni, bo zdecydowanie na to zasługujesz!🎂🎈💖🍰✨</p>
+                    </div>
+                </div>
+            </div>
+            <footer>
+                Stworzone z myślą o wspaniałej osobie. 🤍
+            </footer>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
